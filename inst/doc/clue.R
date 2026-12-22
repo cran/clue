@@ -244,5 +244,3 @@ round(sapply(hens, cl_dissimilarity, d), 4)
 ###################################################
 ahens <- c(L2opt = cl_ensemble(u), hens)
 round(cl_dissimilarity(ahens, method = "gamma"), 2)
-
-
